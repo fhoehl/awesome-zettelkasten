@@ -26,6 +26,7 @@
 - [Foam](https://www.producthunt.com/posts/foam)
 - [IWE](https://github.com/iwe-org/iwe)
 - [Logseq](https://logseq.com)
+- [Lydie](https://lydie.co)
 - [nb](https://github.com/xwmx/nb)
 - [Napkin](https://www.napkin.one)
 - [Neuron](https://neuron.zettel.page/)
