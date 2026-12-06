@@ -89,6 +89,7 @@
 
 ## Misc
 
+- [PageToMD](https://alapha888.github.io/muse-plugins/page-to-md.html). Microsoft Edge extension that clips a web page (including WeChat articles) to a local Markdown file for your vault, with no account and no upload.
 - [notenote.link](https://github.com/Maxence-L/notenote.link). A [Jekyll](https://jekyllrb.com) digital garden template, optimized for integration with [Obsidian](https://obsidian.md).
 - [roam-to-git](https://github.com/MatthieuBizien/roam-to-git). Automatic RoamResearch backup.
 - [slipbox](https://github.com/lggruspe/slipbox). A static site generator for Zettelkasten notes.
