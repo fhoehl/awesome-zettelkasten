@@ -89,6 +89,7 @@
 
 ## Misc
 
+- [COG Second Brain](https://github.com/huytieu/COG-second-brain). Obsidian vault run by AI agents (Claude Code, Cursor, Gemini CLI, Codex): its `/dream` skill files inbox captures into notes, adds back-links, and reports orphan notes.
 - [notenote.link](https://github.com/Maxence-L/notenote.link). A [Jekyll](https://jekyllrb.com) digital garden template, optimized for integration with [Obsidian](https://obsidian.md).
 - [roam-to-git](https://github.com/MatthieuBizien/roam-to-git). Automatic RoamResearch backup.
 - [slipbox](https://github.com/lggruspe/slipbox). A static site generator for Zettelkasten notes.
