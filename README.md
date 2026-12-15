@@ -86,6 +86,7 @@
 - [Dynalist](https://dynalist.io)
 - [WorkFlowy](https://workflowy.com/list-maker/)
 - [OmniOutliner](https://www.omnigroup.com/omnioutliner)
+- [Sumi](https://sumi.mikaili.io)
 
 ## Misc
 
