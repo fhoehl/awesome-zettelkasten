@@ -35,6 +35,7 @@
 - [Obsidian](https://obsidian.md)
 - [QOwnNotes](https://www.qownnotes.org)
 - [Reflect](https://reflect.app)
+- [reminds](https://reminds-app.com/en/zettelkasten) - Local-first AI card notes app with fleeting notes, bidirectional links, 3D knowledge graph, and Ebbinghaus AI cloze daily review.
 - [Remnote](https://www.remnote.io/homepage)
 - [Roam](https://roamresearch.com)
 - [Sublimeless_ZK](https://github.com/renerocksai/sublimeless_zk)
