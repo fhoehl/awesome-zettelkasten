@@ -36,6 +36,7 @@
 - [QOwnNotes](https://www.qownnotes.org)
 - [Reflect](https://reflect.app)
 - [Remnote](https://www.remnote.io/homepage)
+- [ReMynd](https://remyndai.com)
 - [Roam](https://roamresearch.com)
 - [Sublimeless_ZK](https://github.com/renerocksai/sublimeless_zk)
 - [Supernotes](https://supernotes.app)
