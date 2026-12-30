@@ -24,6 +24,7 @@
 - [DEVONthink](http://www.devontechnologies.com/products/devonthink/)
 - [Exegesis](https://exegesis.io)
 - [Foam](https://www.producthunt.com/posts/foam)
+- [Folia for Mac](https://www.foliapad.com/)
 - [IWE](https://github.com/iwe-org/iwe)
 - [Logseq](https://logseq.com)
 - [nb](https://github.com/xwmx/nb)
